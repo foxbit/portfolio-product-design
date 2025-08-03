@@ -1,0 +1,33 @@
+disabled = false
+languageCode = "en"
+languageName = "English"
+weight = 1
+title = "ARCreator"
+
+[params]
+displayName = "EN"
+isoCode = "en"
+rtl = false
+dateFormat = "2 January 2006"
+description = "Pixels, Portfolio & Purpose"
+
+[[params.author.links]]
+email = "angelorosa@gmail.com"
+
+[[params.author.links]]
+github = "https://github.com/foxbit"
+
+[[params.author.links]]
+instagram = "https://www.instagram.com/angelorosa"
+
+[[params.author.links]]
+linkedin = "https://www.linkedin.com/in/angelowz/"
+
+[[params.author.links]]
+whatsapp = "+5541996202282"
+
+["params.author"]
+name = "Angelo Rosa"
+headline = "Product Designer"
+image = "profile-pic.png"
+bio = "Product Designer passionate about digital design and innovation. With over 10 years of experience, I create digital solutions that address real business needs and deliver value to users."
